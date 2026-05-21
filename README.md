@@ -58,9 +58,6 @@ Understanding urban crime requires analyzing multiple dimensions such as socioec
 
 
 
-\## 📸 Dashboard Preview
-
-(Add screenshots here)
 
 
 
